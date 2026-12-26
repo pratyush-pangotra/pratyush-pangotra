@@ -1,136 +1,104 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=220&section=header&text=Pratyush%20Pangotra&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Software%20%7C%20Embedded%20Systems%20%7C%20Machine%20Learning&descAlignY=52&descSize=20&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1410,60:12261C,100:1E4A33&height=210&section=header&text=Pratyush%20Pangotra&fontSize=46&fontColor=F1F1EA&fontAlignY=36&desc=Embedded%20Systems%20%C2%B7%20Hardware%20Development%20%C2%B7%20Intelligent%20Devices&descAlignY=56&descSize=17&animation=fadeIn" width="100%"/>
 
-<br/>
-
-<a href="https://pratyushpangotra.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/pratyush-pangotra"><img src="https://img.shields.io/badge/GITHUB-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://linkedin.com/in/pratyush-pangotra"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:pratyushpangotra74@gmail.com"><img src="https://img.shields.io/badge/EMAIL-333333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=64748B&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineer;Full-Stack+%2B+Embedded+Systems+Developer;Machine+Learning+%26+Applied+AI;Open+Source+Contributor" alt="Typing SVG" />
+<a href="https://pratyushpangotra.vercel.app"><img src="https://img.shields.io/badge/The_Signal_Lab-Portfolio-C8793A?style=for-the-badge&labelColor=12261C" /></a>
+<a href="https://linkedin.com/in/pratyush-pangotra"><img src="https://img.shields.io/badge/LinkedIn-pratyush--pangotra-C8793A?style=for-the-badge&logo=linkedin&logoColor=F1F1EA&labelColor=12261C" /></a>
+<a href="mailto:pratyushpangotra74@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-C8793A?style=for-the-badge&logo=gmail&logoColor=F1F1EA&labelColor=12261C" /></a>
 
 </div>
 
 <br/>
 
-I work across full-stack development, embedded systems, and applied machine learning, and enjoy taking ideas from prototype to working product.
+I'm an **Electronics and Communication Engineering** student at MIET Jammu (2025–2029). I build
+microcontroller-based systems end to end: sensors, firmware, wireless links and the dashboards that read them.
 
-<br/>
+- 🔧 **Hardware Development Intern** at **ReLive Genomics**: component evaluation, breadboarding, PCB planning and bring-up for early-stage devices
+- 🚀 **Co-founder, COO and CPO** at **[Eusebeia](https://eusebeia.in)**: products in developer tools, EdTech and HealthTech
+- 🌲 Pitched **ForestGuard** at **IEEE YESIST12 2026**
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:334155&height=45&text=Focus%20Areas&fontSize=18&fontColor=ffffff&fontAlignY=60&width=100%" width="100%"/>
-</div>
+## Featured builds
 
-<table width="100%">
+<table>
 <tr>
-<td valign="top" width="33%">
+<td width="50%" valign="top">
 
-**Building**
-- Full-stack web development
-- Embedded systems & IoT
-- Applied machine learning
-- Open Source projects
+### Machine Black Box
+**ESP32 · MPU6050 · ADS1115 · SCT-013 · MQTT**
 
-</td>
-<td valign="top" width="33%">
+A flight recorder for machines. It keeps a rolling buffer of vibration, motor current and temperature
+and saves the seconds before a fault to an MQTT dashboard. The dashboard flags disconnected sensors.
 
-**Learning**
-- System design
-- DevOps
-- Scalable backend architecture
-- AI engineering
+[Repository](https://github.com/pratyush-pangotra/Machine-black-box) · [Live console demo](https://pratyushpangotra.vercel.app/#projects)
 
 </td>
-<td valign="top" width="33%">
+<td width="50%" valign="top">
 
-**Interested In**
-- Open source
-- Developer tools
-- Robotics
-- Data science
+### ForestGuard
+**ESP32 · MQ-135 · DHT22**
+
+A multi-node early forest fire detection network. A node alerts only when gas and temperature rise together
+and stay high for 10 seconds, which cuts false alarms. It detects pre-fire conditions, before ignition.
+
+[Try the alert logic on the Live Bench](https://pratyushpangotra.vercel.app/#live-bench)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Smart School Bell
+**ESP32 · ESP-NOW**
+
+ESP32 boards that run a school bell schedule and talk to each other wirelessly over ESP-NOW.
+
+[Repository](https://github.com/pratyush-pangotra/esp32-smart-bell-system)
+
+</td>
+<td width="50%" valign="top">
+
+### Blood Group from Fingerprints
+**Python · CNN · ResNet-18**
+
+Non-invasive blood group prediction: a custom CNN (89.2% test accuracy) and a fine-tuned ResNet-18
+(91.2%) classifying 8 blood groups from fingerprint images.
 
 </td>
 </tr>
 </table>
 
+## Toolbox
+
+| | |
+| --- | --- |
+| **Microcontrollers** | ESP32, ESP32-C3, ESP32-CAM, ESP8266, Arduino, nRF |
+| **Protocols** | I2C, SPI, UART, MQTT, ESP-NOW, BLE, LoRa |
+| **Sensors** | MPU6050, MAX30102, ADS1115, SCT-013, DS18B20, DHT22, MQ-2, MQ-135, PIR, OLED/TFT |
+| **Hardware** | Circuit prototyping, breadboarding, perfboard assembly, soldering, debugging |
+| **Programming** | C, Embedded C (Arduino), Python, SQL (MySQL) |
+| **Data and ML** | pandas, NumPy, Matplotlib, CNNs, transfer learning |
+| **Web and tools** | Next.js, React, Flask, Supabase, Git, VS Code, Arduino IDE |
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:334155&height=45&text=Tech%20Stack&fontSize=18&fontColor=ffffff&fontAlignY=60&width=100%" width="100%"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=arduino,c,python,mysql,nextjs,react,flask,supabase,git,vscode&theme=dark" />
 </div>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=nextjs,flask,fastapi,dotnet,tailwind,wordpress&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=docker,firebase,supabase,vercel,netlify,cloudflare&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,cmake,npm,notion,figma&theme=dark" />
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:334155&height=45&text=GitHub%20Analytics&fontSize=18&fontColor=ffffff&fontAlignY=60&width=100%" width="100%"/>
-</div>
+## Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pratyush-pangotra&theme=github-compact&bg_color=0d1117&color=94a3b8&line=64748b&point=e2e8f0&area=true&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pratyush-pangotra&theme=minimal&bg_color=ffffff&color=334155&line=334155&point=0f172a&area=true&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pratyush-pangotra&theme=minimal&hide_border=true" width="100%"/>
-</picture>
+<img src="https://github-readme-stats.shion.dev/api?username=pratyush-pangotra&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B1410&title_color=C8793A&text_color=F1F1EA&icon_color=C9CED2" height="165"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=pratyush-pangotra&hide_border=true&layout=compact&bg_color=0B1410&title_color=C8793A&text_color=F1F1EA" height="165"/>
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=pratyush-pangotra&theme=dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=94a3b8&text_color=c9d1d9&icon_color=64748b">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=pratyush-pangotra&theme=default&hide_border=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=334155&text_color=1e293b&icon_color=64748b">
-  <img src="https://github-readme-stats.shion.dev/api?username=pratyush-pangotra&hide_border=true" width="48%"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=pratyush-pangotra&theme=dark&hide_border=true&layout=compact&bg_color=0d1117&title_color=94a3b8&text_color=c9d1d9">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=pratyush-pangotra&theme=default&hide_border=true&layout=compact&bg_color=ffffff&title_color=334155&text_color=1e293b">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=pratyush-pangotra&hide_border=true&layout=compact" width="30%"/>
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pratyush-pangotra&theme=dark&hide_border=true&background=0d1117&stroke=64748b&ring=94a3b8&fire=e2e8f0&currStreakLabel=94a3b8">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=pratyush-pangotra&theme=default&hide_border=true&background=ffffff&stroke=334155&ring=334155&fire=1e293b">
-  <img src="https://streak-stats.demolab.com/?user=pratyush-pangotra&hide_border=true" width="60%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pratyush-pangotra/pratyush-pangotra/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pratyush-pangotra/pratyush-pangotra/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/pratyush-pangotra/pratyush-pangotra/output/github-contribution-grid-snake.svg" width="100%"/>
 </picture>
 
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:334155&height=45&text=Trophies&fontSize=18&fontColor=ffffff&fontAlignY=60&width=100%" width="100%"/>
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=pratyush-pangotra&theme=dark&no-frame=true&margin-w=10&row=1&column=7">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=pratyush-pangotra&theme=flat&no-frame=true&margin-w=10&row=1&column=7">
-  <img src="https://github-profile-trophy.vercel.app/?username=pratyush-pangotra&theme=flat&no-frame=true&row=1&column=7" width="100%"/>
-</picture>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:334155&height=3&width=100%" width="100%"/>
-
-<div align="center">
-
-<sub>Build. Learn. Share. Repeat.</sub>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=pratyush-pangotra&color=334155&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E4A33,40:12261C,100:0B1410&height=100&section=footer" width="100%"/>
